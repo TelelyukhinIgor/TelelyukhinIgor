@@ -107,7 +107,7 @@ If you are about to give an AI agent a costly job, or you already have and want 
 
 Send a short description of the decision or system at stake, and I will tell you honestly whether I can help.
 
-- Email: [igor@telelyukhin.com](mailto:igor@telelyukhin.com)
+- Email: [igor@telelyhin.com](mailto:igor@telelyhin.com)
 - LinkedIn: [Igor Telelyukhin](https://www.linkedin.com/in/igor-telelyukhin/)
 
 ---
